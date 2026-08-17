@@ -9,7 +9,7 @@ catalog:
   "vite": "8.0.13"
   "vitest": "1.6.0"
   "rimraf": "6.0.1"
-  "auklet": "0.3.4"
+  "auklet": "0.8.1"
   "react": "19.2.6"
   "react-dom": "19.2.6"
   "react-router": "^7.14.2"
