@@ -13,7 +13,7 @@ basics:
       url: https://github.com/imtaotao
 
 summary:
-  - Hi，我目前在字节跳动工作，参与一些有趣的项目，例如微前端、微组件、前端部署服务以及高效的共享开发模型。现阶段我正在学习一些编译原理和 AI 相关的知识，如果你也对这些感兴趣，欢迎和我讨论！
+  - Hi，我做过一些有趣的项目，例如微前端、微组件、前端部署服务以及高效的共享开发模型。现阶段我正在学习一些编译原理和 AI 相关的知识，如果你也对这些感兴趣，欢迎和我讨论！
 
 skills:
   - category: 前端
@@ -97,11 +97,19 @@ experiences:
     department: TikTok Shop
     role: 前端技术专家
     startAt: 2024-04
-    endAt: present
+    endAt: 2026-07
     highlights:
       - 技术侧：负责电商前端部署服务的建设，page-server、ssr-server、性能优化。
       - 技术侧：工程基建（CLI、工程模板）。
       - 技术侧：支持合规需求与机房迁移等专项。
+
+  - company: chowbus
+    department: 前端开发组
+    role: 前端架构师
+    startAt: 2026-08
+    endAt: present
+    highlights:
+      - 前端基础建设
 
 openSourceProjectsIntro:
   - 以下是我维护的开源项目, 如果你也感兴趣, 欢迎讨论 👏🏻

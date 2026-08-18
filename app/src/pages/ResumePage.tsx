@@ -19,6 +19,7 @@ import zhenaiIconUrl from '#app/assets/image/zhenai.svg';
 import codemonIconUrl from '#app/assets/image/codemon.svg';
 import tencentIconUrl from '#app/assets/image/tencent.svg';
 import bytedanceIconUrl from '#app/assets/image/bytedance.svg';
+import chowbusIconUrl from '#app/assets/image/chowbus.png';
 
 const resumeAssets: ResumeImageAssets = {
   defaultAvatarUrl,
@@ -28,6 +29,7 @@ const resumeAssets: ResumeImageAssets = {
     tencent: tencentIconUrl,
     zhenai: zhenaiIconUrl,
     codemon: codemonIconUrl,
+    chowbus: chowbusIconUrl,
   },
 };
 

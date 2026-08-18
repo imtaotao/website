@@ -39,13 +39,19 @@ type PageSpec = {
 const getKeepTogetherRangesCssPx = (root: HTMLElement) => {
   const rootRect = root.getBoundingClientRect();
   const nodes = Array.from(
-    root.querySelectorAll<HTMLElement>('[data-export-keep-together]'),
+    root.querySelectorAll<HTMLElement>(
+      '[data-export-keep-together], [data-export-keep-with-company-header]',
+    ),
   );
 
   return nodes
     .map((node) => {
       const r = node.getBoundingClientRect();
-      const top = Math.max(0, r.top - rootRect.top);
+      const companyCard = node.dataset.exportKeepWithCompanyHeader
+        ? node.closest<HTMLElement>('[data-export-company-card]')
+        : null;
+      const rangeTop = companyCard?.getBoundingClientRect().top ?? r.top;
+      const top = Math.max(0, rangeTop - rootRect.top);
       const bottom = Math.max(top, r.bottom - rootRect.top);
       const strict = node.dataset.exportKeepTogether === 'strict';
       return { topPx: top, bottomPx: bottom, strict };
@@ -167,11 +173,11 @@ export const Shell = forwardRef<
   const [pages, setPages] = useState<PageSpec[]>([{ offsetY: 0, heightPx: 1 }]);
 
   const pageCardClassName = useMemo(() => {
-    return 'mx-auto w-full max-w-198.5 rounded-[2px] bg-white shadow-md shadow-zinc-300/70';
+    return 'resume-page mx-auto w-full max-w-198.5 rounded-[2px] bg-white shadow-md shadow-zinc-300/70';
   }, []);
 
   const pageInnerClassName = useMemo(() => {
-    return 'h-full w-full px-5 pt-6 pb-5 md:px-8 md:pt-7 md:pb-6';
+    return 'h-full w-full px-5 pt-8 pb-5 md:px-8 md:pt-9 md:pb-6';
   }, []);
 
   useLayoutEffect(() => {

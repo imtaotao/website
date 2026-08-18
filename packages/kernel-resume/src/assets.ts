@@ -6,5 +6,6 @@ export type ResumeImageAssets = {
     tencent?: string;
     zhenai?: string;
     codemon?: string;
+    chowbus?: string;
   };
 };

@@ -1,5 +1,5 @@
 import { useCallback, useRef, useState, type CSSProperties } from 'react';
-import { CodeIcon, HomeIcon, RocketIcon } from '@radix-ui/react-icons';
+import { CodeIcon, RocketIcon } from '@radix-ui/react-icons';
 import { Card, Group } from 'willa';
 
 import { type ResumeExperience } from '#resume/parser';
@@ -32,6 +32,8 @@ type HighlightKind = 'business' | 'tech' | 'other';
 type CompanyLogoSpec = {
   match: (company: string) => boolean;
   className: string;
+  imageClassName?: string;
+  wordmark?: boolean;
   render?: (company: string) => React.ReactNode;
   label?: string;
   iconSrc?: string;
@@ -60,6 +62,13 @@ const createCompanyLogoSpec = (assets?: ResumeImageAssets) => {
       className: 'bg-white',
     },
     {
+      match: (c) => c.toLowerCase().includes('chowbus'),
+      iconSrc: assets?.companyIconUrls?.chowbus,
+      className: 'bg-white',
+      imageClassName: 'h-3.5 w-auto max-w-none',
+      wordmark: true,
+    },
+    {
       match: (c) => c.includes('湖南'),
       label: 'H',
       className: 'bg-[#0b6f60] text-white',
@@ -83,15 +92,20 @@ const CompanyLogo = (props: {
   assets?: ResumeImageAssets;
 }) => {
   const name = props.company;
-  const base =
-    'inline-flex h-4 w-4 items-center justify-center overflow-hidden rounded-[4px] text-[10px] font-bold leading-none';
-
   const spec = createCompanyLogoSpec(props.assets).find((s) => s.match(name));
+  const base = `relative inline-flex h-4 items-center justify-center overflow-hidden rounded-[4px] text-[10px] font-bold leading-none ${
+    spec?.wordmark ? 'w-[79px]' : 'w-4'
+  }`;
   if (spec) {
     return (
       <span aria-hidden className={base + ' ' + spec.className} title={name}>
         {spec.iconSrc ? (
-          <img alt="" aria-hidden src={spec.iconSrc} className="h-4 w-4" />
+          <img
+            alt=""
+            aria-hidden
+            src={spec.iconSrc}
+            className={spec.imageClassName ?? 'h-4 w-4'}
+          />
         ) : spec.render ? (
           spec.render(name)
         ) : (
@@ -101,7 +115,15 @@ const CompanyLogo = (props: {
     );
   }
 
-  return <HomeIcon className="h-4 w-4 text-zinc-400" />;
+  return (
+    <span
+      aria-hidden
+      className={base + ' bg-zinc-100 text-zinc-500'}
+      title={name}
+    >
+      {companyInitial(name)}
+    </span>
+  );
 };
 
 const HighlightKindIcon = (props: { kind: HighlightKind }) => {
@@ -304,7 +326,7 @@ export function ExperienceList(props: {
               key={c.company}
               variant="soft"
               padding="md"
-              data-export-keep-together="true"
+              data-export-company-card="true"
               role="button"
               tabIndex={0}
               style={getExperienceCardStyle({ copied, hovered })}
@@ -328,7 +350,15 @@ export function ExperienceList(props: {
                 className="text-base font-semibold tracking-tight text-zinc-900"
               >
                 <CompanyLogo company={c.company} assets={props.assets} />
-                <span>{c.company}</span>
+                <span
+                  className={
+                    c.company.toLowerCase().includes('chowbus')
+                      ? 'sr-only'
+                      : undefined
+                  }
+                >
+                  {c.company}
+                </span>
                 {copied ? (
                   <span className="ml-1 whitespace-nowrap font-sans text-[10px] font-semibold text-emerald-700">
                     <span className="sm:hidden">✓</span>
@@ -338,7 +368,7 @@ export function ExperienceList(props: {
               </Group>
 
               <div className="mt-3 space-y-6">
-                {c.departments.map((d) => {
+                {c.departments.map((d, departmentIndex) => {
                   const depStartAt = d.items.reduce(
                     (acc, cur) => minYearMonth(acc, cur.startAt),
                     d.items[0]?.startAt ?? '',
@@ -356,7 +386,12 @@ export function ExperienceList(props: {
                   return (
                     <section
                       key={`${c.company}:${d.department ?? '__default'}`}
-                      data-export-keep-together="true"
+                      data-export-keep-together={
+                        departmentIndex === 0 ? undefined : 'true'
+                      }
+                      data-export-keep-with-company-header={
+                        departmentIndex === 0 ? 'true' : undefined
+                      }
                       className="rounded-md px-3 py-2"
                     >
                       {d.department || roleText ? (
@@ -401,7 +436,6 @@ export function ExperienceList(props: {
                               key={`${idx}:${e.company}:${e.department ?? ''}:${
                                 e.role
                               }:${e.startAt}:${e.endAt}`}
-                              data-export-keep-together="true"
                             >
                               {showRole ? (
                                 <div className="resume-experience-role-item text-zinc-900">
