@@ -26,6 +26,10 @@ import {
 import type { BlogArticleFrontmatter } from '#blog/articleTypes';
 import { SummaryCards } from '#blog/components/SummaryCards';
 import { Columns, Column } from '#blog/components/Columns';
+import {
+  MusicList as BlogMusicList,
+  type MusicListProps,
+} from '#blog/components/MusicList';
 import { ArticleCover } from '#blog/components/ArticleCover';
 import { ArticleEmptyState } from '#blog/components/ArticleEmptyState';
 import { ArticleFloatingActions } from '#blog/components/ArticleFloatingActions';
@@ -274,10 +278,21 @@ export function ArticlePage(props: ArticlePageProps) {
       );
     };
 
+    const MusicList = (musicListProps: MusicListProps) => {
+      return (
+        <BlogMusicList
+          {...musicListProps}
+          articleSourcePath={article.sourcePath}
+          resolveAssetUrl={props.resolveAssetUrl}
+        />
+      );
+    };
+
     return {
       ...ARTICLE_MDX_COMPONENTS,
       img: Image,
       ImageGallery,
+      MusicList,
     };
   }, [article, openLightbox, props.resolveAssetUrl]);
 

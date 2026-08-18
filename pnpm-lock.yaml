@@ -55,8 +55,8 @@ catalogs:
       specifier: 1.6.0
       version: 1.6.0
     willa:
-      specifier: 0.0.4-alpha.26e6c70
-      version: 0.0.4-alpha.26e6c70
+      specifier: 0.0.5
+      version: 0.0.5
     yaml:
       specifier: 2.8.3
       version: 2.8.3
@@ -133,7 +133,7 @@ importers:
         version: 4.2.4
       willa:
         specifier: 'catalog:'
-        version: 0.0.4-alpha.26e6c70(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        version: 0.0.5(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
     devDependencies:
       '@mdx-js/rollup':
         specifier: ^3.1.1
@@ -209,7 +209,7 @@ importers:
         version: 4.2.4
       willa:
         specifier: 'catalog:'
-        version: 0.0.4-alpha.26e6c70(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        version: 0.0.5(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       yaml:
         specifier: 'catalog:'
         version: 2.8.3
@@ -252,7 +252,7 @@ importers:
         version: 4.2.4
       willa:
         specifier: 'catalog:'
-        version: 0.0.4-alpha.26e6c70(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+        version: 0.0.5(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
     devDependencies:
       '@types/react':
         specifier: 'catalog:'
@@ -1861,36 +1861,36 @@ packages:
   '@vitest/utils@1.6.0':
     resolution: {integrity: sha512-21cPiuGMoMZwiOHa2i4LXkMkMkCGzA+MVFV70jRwHo95dL4x/ts5GZhML1QWuy7yfp3WzK3lRvZi3JnXTYqrBw==}
 
-  '@willa-ui/ai@0.0.4-alpha.26e6c70':
-    resolution: {integrity: sha512-pNOix7D0JGNixxi6TfB71xzDyy6TQFHn/cafUxX1w5X6WyOWLfOY0rHRUjrk2oEZOt4HWvWyNUCVXtJe+kskuA==}
+  '@willa-ui/ai@0.0.5':
+    resolution: {integrity: sha512-ST20ksPuUahJfXaPTeV6f9SFHZ/kQbgF1xq7Zz2wnLeo6hsknXnAcaAwPQkzQpjKcHV+pwn5cbKxUraFFH70Pg==}
     peerDependencies:
       react: 19.2.6
 
-  '@willa-ui/content@0.0.4-alpha.26e6c70':
-    resolution: {integrity: sha512-5PJAu6xQFY+MSfSHPvA2U8bgBmbDzIda+GSeyjFn3zMcnwZTh/fOv2u5sWzx/79dVKFz2uRS7uRMJ+69X007Mg==}
-    peerDependencies:
-      react: 19.2.6
-      react-dom: 19.2.6
-
-  '@willa-ui/form@0.0.4-alpha.26e6c70':
-    resolution: {integrity: sha512-3Wc48zAaeTdYdPZLbVxq3AIA+R0dBefjEMRv64YmQ/eT9t3bL0ucMcL4LffMyLojD4X07GSFYfsK1xaoM8LvBg==}
+  '@willa-ui/content@0.0.5':
+    resolution: {integrity: sha512-84YYnvDXJt1wKEaswnQRCXeuP1CK41IfjMOc4bk/iCie/a841133PfW32xDVbik7OgmOpLqihCAVeVPwIt9mSQ==}
     peerDependencies:
       react: 19.2.6
       react-dom: 19.2.6
 
-  '@willa-ui/layout@0.0.4-alpha.26e6c70':
-    resolution: {integrity: sha512-mC0hqH+qK1Kd+yK7J1KQw1VaBr4kVUvGqZKfst73lI9vaE8q6BpdRY2/R/QiEomi42/ni1qiKsp8JN3NdeRmcw==}
+  '@willa-ui/form@0.0.5':
+    resolution: {integrity: sha512-inEQ0X13qDDB3MInT8KMC+KCs3ypvmjMNThnop8JYCs5Zk8meb5CUa4STqoLWNLtpqsmsYs9vQtpKS5qx6zf+g==}
     peerDependencies:
       react: 19.2.6
       react-dom: 19.2.6
 
-  '@willa-ui/shared@0.0.4-alpha.26e6c70':
-    resolution: {integrity: sha512-tBL1AV5XcPIC21m9jkiKix9eMLP8awyMzM//Nvx8H34vTxNEGGAJhzG60JSkd/dPqq8RP8QaiHAG/W4BpsrEzQ==}
+  '@willa-ui/layout@0.0.5':
+    resolution: {integrity: sha512-IXqL7FRuD22Dei/qWzWQ+vNzyakJ82RiaMgp1PC2l0yjV4WUEAnzYA8DPIJ0woSjOua4eZj6iFTbYYiS18Tkbw==}
+    peerDependencies:
+      react: 19.2.6
+      react-dom: 19.2.6
+
+  '@willa-ui/shared@0.0.5':
+    resolution: {integrity: sha512-1A1MM/vjfZS5+31uBnlKshp0ST0OJrF/uY8UU4/CnpCFAc/mfJ2Ij+zsqHlMNqaMP6GE2qRllqLbZgWAVLO2Ow==}
     peerDependencies:
       react: 19.2.6
 
-  '@willa-ui/widgets@0.0.4-alpha.26e6c70':
-    resolution: {integrity: sha512-LD/Sg5G9gNdMv8VA97FVn0A/sO5eds007+o+tE0NjfsOGUQgFmeJDL10wEJr+dmqlGSYDd3S56S0ENP7vFNkcg==}
+  '@willa-ui/widgets@0.0.5':
+    resolution: {integrity: sha512-0hRpHPMPYBr1oGtCquD33gbPWRRNjsG8y/RQo/Sm2ipfdKVbV45OKUDwIv5Xr7vG+P9Y/nxLdQJNgnFrgMZE4Q==}
     peerDependencies:
       react: 19.2.6
       react-dom: 19.2.6
@@ -4591,8 +4591,8 @@ packages:
     engines: {node: '>=8'}
     hasBin: true
 
-  willa@0.0.4-alpha.26e6c70:
-    resolution: {integrity: sha512-dCa0kLTV3Gn27QYAVzJ9O2idX3ivQGGNHkXrsEdTDRW4LEYU/SF71uM/hIPSHHXzqZysdKkT9EG4iDvmQpp4zw==}
+  willa@0.0.5:
+    resolution: {integrity: sha512-z+85fWWkzTXTuAfSh+lOvK1ecxjd36kCJmao1KnAKgmVusKLlOdwBXeXDNL1uoqj77YmlTLYmUyojl5OGElHKQ==}
     peerDependencies:
       react: 19.2.6
       react-dom: 19.2.6
@@ -6118,24 +6118,24 @@ snapshots:
       loupe: 2.3.7
       pretty-format: 29.7.0
 
-  '@willa-ui/ai@0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
+  '@willa-ui/ai@0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
     dependencies:
       '@radix-ui/react-icons': 1.3.2(react@19.2.6)
-      '@willa-ui/content': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/form': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/layout': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/shared': 0.0.4-alpha.26e6c70(react@19.2.6)
+      '@willa-ui/content': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/form': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/layout': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/shared': 0.0.5(react@19.2.6)
       aidly: 1.37.0
       classnames: 2.5.1
       react: 19.2.6
     transitivePeerDependencies:
       - react-dom
 
-  '@willa-ui/content@0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
+  '@willa-ui/content@0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
     dependencies:
       '@radix-ui/react-icons': 1.3.2(react@19.2.6)
-      '@willa-ui/layout': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/shared': 0.0.4-alpha.26e6c70(react@19.2.6)
+      '@willa-ui/layout': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/shared': 0.0.5(react@19.2.6)
       aidly: 1.37.0
       classnames: 2.5.1
       diff: 9.0.0
@@ -6143,40 +6143,40 @@ snapshots:
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
 
-  '@willa-ui/form@0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
+  '@willa-ui/form@0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
     dependencies:
       '@radix-ui/react-icons': 1.3.2(react@19.2.6)
-      '@willa-ui/content': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/layout': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/shared': 0.0.4-alpha.26e6c70(react@19.2.6)
+      '@willa-ui/content': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/layout': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/shared': 0.0.5(react@19.2.6)
       aidly: 1.37.0
       classnames: 2.5.1
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
 
-  '@willa-ui/layout@0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
+  '@willa-ui/layout@0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
     dependencies:
       '@radix-ui/react-icons': 1.3.2(react@19.2.6)
-      '@willa-ui/shared': 0.0.4-alpha.26e6c70(react@19.2.6)
+      '@willa-ui/shared': 0.0.5(react@19.2.6)
       aidly: 1.37.0
       classnames: 2.5.1
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
 
-  '@willa-ui/shared@0.0.4-alpha.26e6c70(react@19.2.6)':
+  '@willa-ui/shared@0.0.5(react@19.2.6)':
     dependencies:
       aidly: 1.37.0
       highlight.js: 11.11.1
       react: 19.2.6
 
-  '@willa-ui/widgets@0.0.4-alpha.26e6c70(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
+  '@willa-ui/widgets@0.0.5(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)':
     dependencies:
       '@mdx-js/react': 3.1.1(@types/react@19.2.14)(react@19.2.6)
       '@radix-ui/react-icons': 1.3.2(react@19.2.6)
-      '@willa-ui/content': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/form': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/layout': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/shared': 0.0.4-alpha.26e6c70(react@19.2.6)
+      '@willa-ui/content': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/form': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/layout': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/shared': 0.0.5(react@19.2.6)
       aidly: 1.37.0
       classnames: 2.5.1
       qrcode.react: 4.2.0(react@19.2.6)
@@ -9536,13 +9536,13 @@ snapshots:
       siginfo: 2.0.0
       stackback: 0.0.2
 
-  willa@0.0.4-alpha.26e6c70(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
+  willa@0.0.5(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6):
     dependencies:
-      '@willa-ui/ai': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/content': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/form': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/layout': 0.0.4-alpha.26e6c70(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
-      '@willa-ui/widgets': 0.0.4-alpha.26e6c70(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/ai': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/content': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/form': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/layout': 0.0.5(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
+      '@willa-ui/widgets': 0.0.5(@types/react@19.2.14)(react-dom@19.2.6(react@19.2.6))(react@19.2.6)
       react: 19.2.6
       react-dom: 19.2.6(react@19.2.6)
     transitivePeerDependencies:
