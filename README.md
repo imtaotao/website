@@ -65,7 +65,9 @@ Blog posts live under `blog/`. Each post keeps its content and local image asset
 
 ## Resource
 
-- https://doc.edk24.com/music163
+```shell
+pnpm run music https:/xx
+```
 
 ## Codex Notes
 

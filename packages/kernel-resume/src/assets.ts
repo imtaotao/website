@@ -3,6 +3,7 @@ export type ResumeImageAssets = {
   zhihuIconUrl?: string;
   companyIconUrls?: {
     bytedance?: string;
+    dji?: string;
     tencent?: string;
     zhenai?: string;
     codemon?: string;

@@ -94,6 +94,11 @@
   font-size: 0.82rem;
 }
 
+.blog-music-error a {
+  margin-inline-start: 0.35em;
+  text-decoration: underline;
+}
+
 .blog-music-tracks.willa-list {
   overflow: hidden;
   border-color: color-mix(in srgb, var(--blog-line) 70%, transparent);

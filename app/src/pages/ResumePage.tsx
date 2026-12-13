@@ -19,6 +19,7 @@ import zhenaiIconUrl from '#app/assets/image/zhenai.svg';
 import codemonIconUrl from '#app/assets/image/codemon.svg';
 import tencentIconUrl from '#app/assets/image/tencent.svg';
 import bytedanceIconUrl from '#app/assets/image/bytedance.svg';
+import djiIconUrl from '#app/assets/image/dji.svg';
 import chowbusIconUrl from '#app/assets/image/chowbus.png';
 
 const resumeAssets: ResumeImageAssets = {
@@ -26,6 +27,7 @@ const resumeAssets: ResumeImageAssets = {
   zhihuIconUrl,
   companyIconUrls: {
     bytedance: bytedanceIconUrl,
+    dji: djiIconUrl,
     tencent: tencentIconUrl,
     zhenai: zhenaiIconUrl,
     codemon: codemonIconUrl,

@@ -12,6 +12,7 @@ import { AudioEmbed, List, type AudioEmbedHandle } from 'willa';
 export type MusicTrack = {
   title: string;
   src: string;
+  songUrl?: string;
   artist?: string;
   album?: string;
 };
@@ -202,7 +203,16 @@ export function MusicList(props: MusicListProps) {
 
       {playErrorIndex === activeIndex ? (
         <p className="blog-music-error" role="status">
-          这首歌暂时无法播放，请稍后再试。
+          {activeTrack.songUrl ? (
+            <>
+              这首歌暂时无法在站内播放。
+              <a href={activeTrack.songUrl} target="_blank" rel="noreferrer">
+                打开网易云音乐
+              </a>
+            </>
+          ) : (
+            '这首歌暂时无法播放，请稍后再试。'
+          )}
         </p>
       ) : null}
 

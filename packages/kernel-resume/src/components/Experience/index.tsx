@@ -42,6 +42,11 @@ type CompanyLogoSpec = {
 const createCompanyLogoSpec = (assets?: ResumeImageAssets) => {
   const specs: Array<CompanyLogoSpec> = [
     {
+      match: (c) => c.includes('大疆'),
+      iconSrc: assets?.companyIconUrls?.dji,
+      className: 'bg-white',
+    },
+    {
       match: (c) => c.includes('字节'),
       iconSrc: assets?.companyIconUrls?.bytedance,
       className: 'bg-white',

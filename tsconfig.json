@@ -1,5 +1,4 @@
 {
-  "exclude": ["scripts"],
   "compilerOptions": {
     "target": "ES2018",
     "module": "preserve",
